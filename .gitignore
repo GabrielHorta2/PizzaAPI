@@ -1,0 +1,11 @@
+# Ignorar pastas de compilação do C#
+[Bb]in/
+[Oo]bj/
+
+# Ignorar pastas ocultas do Visual Studio
+.vs/
+
+# Ignorar arquivos do Banco de Dados SQLite
+*.db
+*.db-shm
+*.db-wal
